@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "model": "SmolVLM-500M-Instruct",
+  "format": "GGUF",
+  "quantization": "Q8_0",
+  "license": "Apache-2.0",
+  "source": "ggml-org/SmolVLM-500M-Instruct-GGUF",
+  "revision": "72e986006ef53e37cdd3f6d4241c90b0f01df376",
+  "files": [
+    {
+      "name": "SmolVLM-500M-Instruct-Q8_0.gguf",
+      "role": "language",
+      "bytes": 436806912,
+      "sha256": "9d4612de6a42214499e301494a3ecc2be0abdd9de44e663bda63f1152fad1bf4",
+      "parts": [
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part001",
+          "bytes": 20971520,
+          "sha256": "51e5ef31d9e18b080d2810ef7b160a90fb6fea01e2a681f075ee6ffdcad2ea70"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part002",
+          "bytes": 20971520,
+          "sha256": "7fabd384a1f307692fc16f92e81174efb3d73d1d438b66625bf47d11dcc48f39"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part003",
+          "bytes": 20971520,
+          "sha256": "35693293fc4e966cb05ebb179b4d1f8d37619460df8c32d186d029cc3d699347"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part004",
+          "bytes": 20971520,
+          "sha256": "bc36d5642506e78c0888ab60665258c1a770558684303de8bafe15092a83ec50"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part005",
+          "bytes": 20971520,
+          "sha256": "c95b74f7f73adef2d9a9b532342236fe049afc29f4e34e5350427620548d4fab"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part006",
+          "bytes": 20971520,
+          "sha256": "c82e3f0ee83ba8b9d02eba3ab7384d082032dbb88eb979904a6838c653940019"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part007",
+          "bytes": 20971520,
+          "sha256": "169c2c3735e9bfe125719e3899c16d2f678adcb245cc7878a4a91993aadca949"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part008",
+          "bytes": 20971520,
+          "sha256": "28a327e719e5bde5825730ade5a21cd9198f3a4270e9bba7964fe3c3a744544e"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part009",
+          "bytes": 20971520,
+          "sha256": "71edaf152384595b9a09dd8904cf628d27cb1fdf9a947465e65b56d6a49e250b"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part010",
+          "bytes": 20971520,
+          "sha256": "c7208c8d966ee0918be5d4bf74572d730e33a150edcd8c4004f93bce978e6a44"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part011",
+          "bytes": 20971520,
+          "sha256": "77ab2134220adf4f1d5e29108c8c47307374d60b2e52886d885d82dedc45ebf7"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part012",
+          "bytes": 20971520,
+          "sha256": "f112b0fde11c26fdd032d7add74025a671399f2efd163b3f1f080dc4ed1bf7f0"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part013",
+          "bytes": 20971520,
+          "sha256": "3d8e63f1cf4115a9372cf2b2902ef1c98ab36f750db366418fb3285cbc053e66"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part014",
+          "bytes": 20971520,
+          "sha256": "f5394a784dca713d866f21eaf6b777473960191c8875e7dbb9d71f27469cb4a1"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part015",
+          "bytes": 20971520,
+          "sha256": "35167b45a6ff8ad17dd481eb627f9bc540ab52bb99c900c0b1aa889a2d56a761"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part016",
+          "bytes": 20971520,
+          "sha256": "265d09fc2e842230fbba155291875b91ab9bfe94796a9713aa70ffa79b90d518"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part017",
+          "bytes": 20971520,
+          "sha256": "af3b8a091a64e0d49fe9ae74c9d58dcd3dca6cbfc645aca46fd59e46642cdeb7"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part018",
+          "bytes": 20971520,
+          "sha256": "d5fcef0c1644d3241f0feaac4b08a6ab9047a5a615073a5d9ec4c4bfa7023f93"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part019",
+          "bytes": 20971520,
+          "sha256": "670300001b08d9d609bb42bcc40883f812da6d604e31c07a56196dc578ccf91e"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part020",
+          "bytes": 20971520,
+          "sha256": "2dd8bcecb3b4e6770c10eabb517a337373d165cc17b7eb03bcfe16c92a17f5e1"
+        },
+        {
+          "path": "SmolVLM-500M-Instruct-Q8_0.gguf.part021",
+          "bytes": 17376512,
+          "sha256": "14e83407dcbf4ffe28cd146a5f67f764efdb082aa669f535dd1200cd822c313d"
+        }
+      ]
+    },
+    {
+      "name": "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf",
+      "role": "vision",
+      "bytes": 108783360,
+      "sha256": "d1eb8b6b23979205fdf63703ed10f788131a3f812c7b1f72e0119d5d81295150",
+      "parts": [
+        {
+          "path": "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf.part001",
+          "bytes": 20971520,
+          "sha256": "61b47e52fc5a4b755fb3083a54abad667f16c9a3b3d238411186386554d66d2b"
+        },
+        {
+          "path": "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf.part002",
+          "bytes": 20971520,
+          "sha256": "60069040ed11abd5f71fff2e6c9b71a26e4b521145fdde06ce2d0cc4a14095bf"
+        },
+        {
+          "path": "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf.part003",
+          "bytes": 20971520,
+          "sha256": "5020d571d3736f9e079dac1f783f886dea42cf81b1502f47f2fbd3ea61639756"
+        },
+        {
+          "path": "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf.part004",
+          "bytes": 20971520,
+          "sha256": "4abf977c6063e18bf3094d0b333a86daf5df75e68a26692c62fa3d78a6bfc650"
+        },
+        {
+          "path": "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf.part005",
+          "bytes": 20971520,
+          "sha256": "19d33c4757dd7a321faed5fc7ed4f304333a3a5e98733b1d1be3993093c237a2"
+        },
+        {
+          "path": "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf.part006",
+          "bytes": 3925760,
+          "sha256": "e1b423c0a750b275d5ed7d1aecf43bb1e67386ae076c0ce56cd6e00be6fc6dc2"
+        }
+      ]
+    }
+  ]
+}
